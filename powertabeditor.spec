@@ -12,9 +12,10 @@ BuildRequires:  doctest-devel
 BuildRequires:  %{_lib}boost-devel
 BuildRequires:  pkgconfig(minizip)
 BuildRequires:	pkgconfig(zlib)
-# Boost.Iostreams 1.93's CMake config requires BZip2 and links -llzma.
+# Boost.Iostreams 1.93's CMake config requires BZip2 and links -llzma and -lzstd.
 BuildRequires:	pkgconfig(bzip2)
 BuildRequires:	pkgconfig(liblzma)
+BuildRequires:	pkgconfig(libzstd)
 BuildRequires:  pkgconfig(nlohmann_json)
 BuildRequires:  pkgconfig(pugixml)
 BuildRequires:	pkgconfig(Qt6Core)
